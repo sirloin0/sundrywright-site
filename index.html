@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sundrywright</title>
+<meta name="claude:search" content="The home page of Sundrywright, a one-person maker of apps. It shows five apps as things hung on a blue workshop board: Giggle Orbit, Gladshelf, Daygreet, Radio Field Kit and the game Shenanigans Farm, with what each does, where to get it and how to write to the maker. A small company website or landing page.">
+<meta name="description" content="Sundrywright makes useful apps for phones, tablets and televisions, and one game: Giggle Orbit, Gladshelf, Daygreet, Radio Field Kit and Shenanigans Farm. No ads and no accounts in any of them.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Hepta Slab";src:url(heptaslab.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light dark;--board:light-dark(#1f56b8,#173f88);--hole:light-dark(#184794,#113168);--shade:light-dark(#163f86,#0f2c5f);--page:light-dark(#fff,#101a2c);--ink:light-dark(#12203a,#eef3fc);--soft:light-dark(#4a5873,#b4c1d8);--line:light-dark(#d3dbe9,#2c3b57);--link:light-dark(#1a4ca6,#9cc0ff);--yel:#ffc62e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.tool b{font-family:"Hepta Slab",Rockwell,Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:4px}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
+.board{color:#fff;background:var(--board) radial-gradient(circle,var(--hole) 2.6px,transparent 3px) 0 0/28px 28px;border-bottom:14px solid var(--yel)}
+.board a{color:#fff}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:14px}
+.logo{font-size:21px;text-decoration:none;display:flex;gap:10px;align-items:center;min-height:44px}
+nav{display:flex;gap:22px}nav a{min-height:44px;display:flex;align-items:center}
+.lead{background:var(--board);width:fit-content;padding:20px 24px 20px 0;margin-top:clamp(8px,3vw,36px)}
+h1{font-size:clamp(33px,5vw,52px);max-width:17ch}
+.lead p{margin:14px 0 0;font-size:19px;max-width:46ch}
+.tools{list-style:none;margin:0;padding:clamp(10px,2vw,26px) 0 30px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.tool{display:block;text-align:center;text-decoration:none}
+.tool svg{display:block;width:100%;height:auto;overflow:visible;transform-origin:50% 7%}
+.tool b{display:inline-block;background:var(--board);padding:4px 8px;font-size:18px}
+a.tool:hover b{text-decoration:underline}
+@media(prefers-reduced-motion:no-preference){a.tool svg{transition:transform .35s ease-out}a.tool:hover svg{transform:rotate(-3deg)}}
+main h2{font-size:clamp(26px,3.4vw,36px)}
+section{padding-block:clamp(40px,6vw,76px)}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:18px}
+article{border-top:2px solid var(--line);padding:24px 0 30px;scroll-margin-top:12px}
+article h3{font-size:24px;display:flex;align-items:center;gap:12px}
+article img{width:44px;height:44px;border-radius:10px}
+article p{margin:12px 0 0;max-width:56ch}
+.where{color:var(--soft)}
+.go{display:inline-flex;align-items:center;min-height:44px;font-weight:600;margin-right:22px}
+.about{border-top:2px solid var(--line)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}
+.two p{margin:14px 0 0;max-width:56ch}
+.mail{font-size:clamp(18px,2.4vw,23px);font-weight:600;display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+footer{background:var(--board);color:#fff;padding-block:22px}
+footer .in{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+@media(max-width:820px){.tools{display:flex;flex-wrap:wrap;justify-content:center}.tools li{flex:0 1 calc(50% - 9px);max-width:210px}.apps,.two{grid-template-columns:minmax(0,1fr)}.tool b{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="board" id="top"><div class="in">
+<header><a class="logo" href="#top"><img src="icon.svg" alt="" width="34" height="34">Sundrywright</a>
+<nav aria-label="Page"><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<div class="lead"><h1>Useful apps, and one small farm</h1>
+<p>For a toddler’s first tablet, a family’s photos, a parent who lives alone, a radio in a backpack, and an evening with nothing to do.</p></div>
+<ul class="tools">
+<li><a class="tool" href="#giggle-orbit"><svg viewBox="0 0 200 230" aria-hidden="true"><circle cx="112" cy="136" r="78" fill="var(--shade)"/><path d="M100 14v40" stroke="#dfe7f5" stroke-width="5"/><circle cx="100" cy="14" r="8" fill="#dfe7f5"/><circle cx="100" cy="128" r="62" fill="none" stroke="#fff" stroke-width="13"/><path d="M155 157a62 62 0 0 1-110 0" fill="none" stroke="#cdd9ee" stroke-width="13"/><g stroke="#0002" stroke-width="2"><circle cx="100" cy="66" r="21" fill="#ff4b4b"/><circle cx="154" cy="97" r="21" fill="#ffd233"/><circle cx="154" cy="159" r="21" fill="#35c768"/><circle cx="100" cy="190" r="21" fill="#18c5c2"/><circle cx="46" cy="159" r="21" fill="#9b5de5"/><circle cx="46" cy="97" r="21" fill="#ff8a2b"/></g><circle cx="100" cy="128" r="25" fill="#ffd233"/><circle cx="92" cy="123" r="3.4" fill="#2b2d42"/><circle cx="108" cy="123" r="3.4" fill="#2b2d42"/><path d="M89 133q11 12 22 0" fill="none" stroke="#2b2d42" stroke-width="3.4" stroke-linecap="round"/></svg><b>Giggle Orbit</b></a></li>
+<li><a class="tool" href="#gladshelf"><svg viewBox="0 0 200 230" aria-hidden="true"><rect x="26" y="66" width="172" height="146" rx="5" fill="var(--shade)"/><path d="M40 60L100 14l60 46" fill="none" stroke="#dfe7f5" stroke-width="3.5"/><circle cx="100" cy="14" r="8" fill="#dfe7f5"/><rect x="14" y="56" width="172" height="146" rx="5" fill="#8a5a36"/><path d="M14 202l14-14h144l14 14z" fill="#643d22"/><path d="M186 56l-14 14v118l14 14z" fill="#754a2b"/><rect x="28" y="70" width="144" height="118" fill="#f3f3ee"/><rect x="42" y="84" width="116" height="90" fill="#9fd4ee"/><circle cx="136" cy="102" r="10" fill="#ffd95e"/><path d="M42 148q34-34 66-8t50-10v44H42z" fill="#5fae62"/><path d="M42 162q50-18 116 0v12H42z" fill="#3f8d4c"/><circle cx="84" cy="136" r="8" fill="#f1c39c"/><path d="M74 168v-16a10 9 0 0 1 20 0v16z" fill="#e14b3b"/><circle cx="105" cy="146" r="6" fill="#c98d62"/><path d="M98 169v-11a7 7 0 0 1 14 0v11z" fill="#ffc62e"/></svg><b>Gladshelf</b></a></li>
+<li><a class="tool" href="#daygreet"><svg viewBox="0 0 200 230" aria-hidden="true"><rect x="42" y="48" width="140" height="166" rx="6" fill="var(--shade)"/><path d="M100 14v34" stroke="#dfe7f5" stroke-width="5"/><circle cx="100" cy="14" r="8" fill="#dfe7f5"/><rect x="30" y="44" width="140" height="160" rx="6" fill="#d3dcea"/><rect x="30" y="40" width="140" height="158" rx="6" fill="#fff"/><path d="M36 40h128a6 6 0 0 1 6 6v34H30V46a6 6 0 0 1 6-6z" fill="#e8492f"/><circle cx="64" cy="52" r="5" fill="#8e2415"/><circle cx="136" cy="52" r="5" fill="#8e2415"/><circle cx="100" cy="139" r="21" fill="#ffc62e"/><g stroke="#ffc62e" stroke-width="7" stroke-linecap="round"><path d="M100 107v-8M100 179v-8M68 139h-8M140 139h-8M77 116l-6-6M129 168l-6-6M123 116l6-6M71 168l6-6"/></g><path d="M170 172v20a6 6 0 0 1-6 6h-20z" fill="#b9c6da"/></svg><b>Daygreet</b></a></li>
+<li><a class="tool" href="#radio-field-kit"><svg viewBox="0 0 200 230" aria-hidden="true"><rect x="28" y="92" width="168" height="120" rx="12" fill="var(--shade)"/><path d="M46 92V44q0-30 54-30t54 30v48" fill="none" stroke="#2a3038" stroke-width="9"/><circle cx="100" cy="14" r="8" fill="#dfe7f5"/><path d="M164 86L186 22" stroke="#dfe7f5" stroke-width="4"/><circle cx="187" cy="20" r="5" fill="#dfe7f5"/><rect x="16" y="82" width="168" height="120" rx="12" fill="#3c4550"/><path d="M16 180h168v10a12 12 0 0 1-12 12H28a12 12 0 0 1-12-12z" fill="#2a3038"/><rect x="30" y="96" width="140" height="56" rx="5" fill="#0f1a17"/><path d="M34 142l14-3 10 3 10-6 8 4 8-32 8 30 14 3 10-16 8 14 12-2 10 4 20-2" fill="none" stroke="#7ce0a0" stroke-width="3.5" stroke-linejoin="round"/><circle cx="50" cy="176" r="13" fill="#ffc62e"/><path d="M50 176l6-9" stroke="#3c4550" stroke-width="4" stroke-linecap="round"/><g fill="#dfe7f5"><rect x="82" y="169" width="22" height="13" rx="3"/><rect x="112" y="169" width="22" height="13" rx="3"/><rect x="142" y="169" width="22" height="13" rx="3"/></g></svg><b>Radio Field Kit</b></a></li>
+<li><a class="tool" href="#shenanigans-farm"><svg viewBox="0 0 200 230" aria-hidden="true"><circle cx="112" cy="138" r="80" fill="var(--shade)"/><path d="M62 72L100 14l38 58" fill="none" stroke="#dfe7f5" stroke-width="3.5"/><circle cx="100" cy="14" r="8" fill="#dfe7f5"/><circle cx="100" cy="130" r="80" fill="#643d22"/><circle cx="100" cy="130" r="72" fill="#e8c57a"/><path d="M31 151q34-20 66 6q34-22 72-12a72 72 0 0 1-138 6z" fill="#6f9a4b"/><g stroke="#33261f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><path d="M90 160v17h-9M110 160v17h11" fill="none" stroke="#e0752d"/><path d="M116 84q-4-16 8-13q4-12 13-3q12-2 8 13z" fill="#d8402f"/><path d="M147 97l17 7-17 7z" fill="#f2b32c"/><path d="M50 106q14 6 30 14q22 2 32-20a18 18 0 0 1 36 2q0 60-46 60q-42 0-52-56z" fill="#fffaf0"/><path d="M74 134q16 14 34 0" fill="none"/></g><path d="M139 114q10 2 6 14q-10 2-11-6z" fill="#d8402f"/><circle cx="133" cy="99" r="3.8" fill="#33261f"/></svg><b>Shenanigans Farm</b></a></li>
+<li><div class="tool"><svg viewBox="0 0 200 230" aria-hidden="true"><circle cx="100" cy="14" r="8" fill="#dfe7f5"/><path d="M52 62a10 10 0 0 1 10-10h76a10 10 0 0 1 10 10v24a10 10 0 0 1-10 10h-24v96a14 14 0 0 1-28 0V96H62a10 10 0 0 1-10-10z" fill="var(--shade)" stroke="#fff" stroke-width="3" stroke-dasharray="7 7"/></svg><b>The next one</b></div></li>
+</ul>
+</div></div>
+<main>
+<section id="apps"><div class="in"><h2>The apps</h2>
+<div class="apps">
+<article id="giggle-orbit"><h3><img src="giggle-orbit.png" alt="">Giggle Orbit</h3>
+<p>A tablet that is your toddler’s own: one ring of big pictures with fourteen things to do behind them, all spoken aloud. For ages 1 to 5. It works without the internet.</p>
+<p class="where">On Amazon Fire tablets now, in the Amazon Appstore. Coming soon to iPhone, iPad and Android. One payment, nothing to buy inside.</p>
+<a class="go" href="https://giggleorbit.sundrywright.com/">See Giggle Orbit</a></article>
+<article id="gladshelf"><h3><img src="gladshelf.png" alt="">Gladshelf</h3>
+<p>Turns a spare tablet into a picture frame that the whole family sends photos and short videos to, from their own phones. Whoever has the frame never has to touch it.</p>
+<p class="where">Free for iPhone and iPad. Sending from outside the home is an optional subscription. Android, Fire tablets and TVs are coming soon.</p>
+<a class="go" href="https://apps.apple.com/app/id6850739962">Get it on the App Store</a><a class="go" href="https://gladshelf.sundrywright.com/">See Gladshelf</a></article>
+<article id="daygreet"><h3><img src="daygreet.svg" alt="">Daygreet</h3>
+<p>Puts the day, the plan, your photos and a few words on your parent’s TV or tablet. You run it from your phone, and you can see when they pressed “I saw it”.</p>
+<p class="where">Coming to Google Play, the Amazon Appstore and the App Store.</p>
+<a class="go" href="https://daygreet.sundrywright.com/">See Daygreet</a></article>
+<article id="radio-field-kit"><h3><img src="radio-field-kit.svg" alt="">Radio Field Kit</h3>
+<p>Plug a USB software radio into an Android phone or tablet and see the signals around you, on a spectrum display with a scanner. No laptop needed.</p>
+<p class="where">In development, not in the stores yet.</p>
+<a class="go" href="https://radiofieldkit.sundrywright.com/">See Radio Field Kit</a></article>
+<article id="shenanigans-farm"><h3><img src="shenanigans-farm.png" alt="">Shenanigans Farm</h3>
+<p>A slow game about a small farm. Clear the old place, plant it, fill it with animals and drive your crates to market. You can’t lose it, and it plays without the internet.</p>
+<p class="where">Being tested on Android phones and tablets, iPhone and iPad. Not in the stores yet. It will cost 99 cents, once.</p>
+<a class="go" href="https://shenanigansfarm.sundrywright.com/">See Shenanigans Farm</a></article>
+</div></div></section>
+<section class="about" id="about"><div class="in two">
+<div><h2>Sundry, and wright</h2><p>Sundry means various. A wright is someone who makes things, as in shipwright or wheelwright. Sundrywright is one person, Nicholas, making apps for quite different needs.</p>
+<p>They have this in common: none of them shows ads, and none of them asks you to make an account.</p></div>
+<div id="contact"><h2>Write to me</h2><p>Questions, problems and ideas about any of the apps are welcome. Please say which app you mean and what device you use.</p>
+<a class="mail" href="mailto:support@sundrywright.com">support@sundrywright.com</a>
+<p>For anything else, use <a href="mailto:hello@sundrywright.com">hello@sundrywright.com</a>.</p></div>
+</div></section>
+</main>
+<footer><div class="in"><span>© 2026 Sundrywright</span><span>This page sets no cookies.</span></div></footer>
+</body>
+</html>
